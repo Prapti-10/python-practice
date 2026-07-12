@@ -1,0 +1,6 @@
+a = int(input("enter your number "))
+print("even ") if a % 2==0 else print("odd")
+num = int(input("enter your number"))
+print ("positive") if num >=0 else ("negative")
+year =  int(input("enter your year"))
+print("leap yaer ") if (year % 4 ==0 and  year % 100 !=0) or year % 400 ==0 else print("not leap tear")
